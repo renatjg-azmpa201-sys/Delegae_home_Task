@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|c:\\users\\vivex\\desktop\\delegate_home_task\\delegatehome\\delegatehome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|solutionrelative:delegatehome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|c:\\users\\vivex\\desktop\\delegate_home_task\\delegatehome\\delegatehome\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|solutionrelative:delegatehome\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|c:\\users\\vivex\\desktop\\delegate_home_task\\delegatehome\\delegatehome\\baseentity\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|solutionrelative:delegatehome\\baseentity\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|c:\\users\\vivex\\desktop\\delegate_home_task\\delegatehome\\delegatehome\\serices\\interfaces\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|solutionrelative:delegatehome\\serices\\interfaces\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|c:\\users\\vivex\\desktop\\delegate_home_task\\delegatehome\\delegatehome\\serices\\interfaces\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|solutionrelative:delegatehome\\serices\\interfaces\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|c:\\users\\vivex\\desktop\\delegate_home_task\\delegatehome\\delegatehome\\serices\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|solutionrelative:delegatehome\\serices\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|c:\\users\\vivex\\desktop\\delegate_home_task\\delegatehome\\delegatehome\\exception\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3FBF5-F7C5-4A77-B0A1-6576B7915ED5}|DelegateHome\\DelegateHome.csproj|solutionrelative:delegatehome\\exception\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Exception\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "DelegateHome\\Exception\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Exception\\NotFoundException.cs",
+              "RelativeToolTip": "DelegateHome\\Exception\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:19:20.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Serices\\Interfaces\\CategoryService.cs",
+              "RelativeDocumentMoniker": "DelegateHome\\Serices\\Interfaces\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Serices\\Interfaces\\CategoryService.cs",
+              "RelativeToolTip": "DelegateHome\\Serices\\Interfaces\\CategoryService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAqwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:18:34.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Serices\\Interfaces\\ProductService.cs",
+              "RelativeDocumentMoniker": "DelegateHome\\Serices\\Interfaces\\ProductService.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Serices\\Interfaces\\ProductService.cs",
+              "RelativeToolTip": "DelegateHome\\Serices\\Interfaces\\ProductService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAA8wFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:18:22.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBaseService.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Serices\\Interfaces\\IBaseService.cs",
+              "RelativeDocumentMoniker": "DelegateHome\\Serices\\Interfaces\\IBaseService.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Serices\\Interfaces\\IBaseService.cs",
+              "RelativeToolTip": "DelegateHome\\Serices\\Interfaces\\IBaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:17:22.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "DelegateHome\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Models\\Product.cs",
+              "RelativeToolTip": "DelegateHome\\Models\\Product.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA8wCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:16:13.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\BaseEntity\\Category.cs",
+              "RelativeDocumentMoniker": "DelegateHome\\BaseEntity\\Category.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\BaseEntity\\Category.cs",
+              "RelativeToolTip": "DelegateHome\\BaseEntity\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:15:23.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Program.cs",
+              "RelativeDocumentMoniker": "DelegateHome\\Program.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Delegate_Home_Task\\DelegateHome\\DelegateHome\\Program.cs",
+              "RelativeToolTip": "DelegateHome\\Program.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAmwNAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:07:59.24Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

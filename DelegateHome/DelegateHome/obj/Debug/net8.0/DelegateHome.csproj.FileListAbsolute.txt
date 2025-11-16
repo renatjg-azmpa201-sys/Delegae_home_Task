@@ -1,0 +1,14 @@
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\bin\Debug\net8.0\DelegateHome.exe
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\bin\Debug\net8.0\DelegateHome.deps.json
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\bin\Debug\net8.0\DelegateHome.runtimeconfig.json
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\bin\Debug\net8.0\DelegateHome.dll
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\bin\Debug\net8.0\DelegateHome.pdb
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\DelegateHome.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\DelegateHome.AssemblyInfoInputs.cache
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\DelegateHome.AssemblyInfo.cs
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\DelegateHome.csproj.CoreCompileInputs.cache
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\DelegateHome.dll
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\refint\DelegateHome.dll
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\DelegateHome.pdb
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\DelegateHome.genruntimeconfig.cache
+C:\Users\vivex\Desktop\Delegate_Home_Task\DelegateHome\DelegateHome\obj\Debug\net8.0\ref\DelegateHome.dll
